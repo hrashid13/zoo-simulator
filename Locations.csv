@@ -1,0 +1,28 @@
+﻿1,Main Entrance Gift Shop,gift_shop,NULL,09:00:00.0000000,18:00:00.0000000,1200,3,Active
+2,Savanna Snack Shack,concession_stand,1,10:00:00.0000000,17:00:00.0000000,400,2,Active
+3,Arctic Treats Cafe,concession_stand,2,10:00:00.0000000,17:00:00.0000000,600,2,Active
+4,Rainforest Photo Booth,photo_booth,3,09:30:00.0000000,17:30:00.0000000,200,1,Active
+5,Central Plaza Food Court,concession_stand,NULL,09:00:00.0000000,18:00:00.0000000,2000,5,Active
+6,Aquarium Gift Shop,gift_shop,5,10:00:00.0000000,17:30:00.0000000,800,2,Active
+7,Desert Oasis Cafe,concession_stand,6,10:30:00.0000000,16:30:00.0000000,500,2,Active
+8,Exit Gift Emporium,gift_shop,NULL,09:00:00.0000000,18:30:00.0000000,1500,3,Active
+9,Main Entrance Gift Shop,gift_shop,NULL,09:00:00.0000000,18:00:00.0000000,1200,3,Active
+10,Savanna Snack Shack,concession_stand,1,10:00:00.0000000,17:00:00.0000000,400,2,Active
+11,Arctic Treats Cafe,concession_stand,2,10:00:00.0000000,17:00:00.0000000,600,2,Active
+12,Rainforest Photo Booth,photo_booth,3,09:30:00.0000000,17:30:00.0000000,200,1,Active
+13,Central Plaza Food Court,concession_stand,NULL,09:00:00.0000000,18:00:00.0000000,2000,5,Active
+14,Aquarium Gift Shop,gift_shop,5,10:00:00.0000000,17:30:00.0000000,800,2,Active
+15,Desert Oasis Cafe,concession_stand,6,10:30:00.0000000,16:30:00.0000000,500,2,Active
+16,Exit Gift Emporium,gift_shop,NULL,09:00:00.0000000,18:30:00.0000000,1500,3,Active
+17,Asian Market Gift Shop,gift_shop,9,09:00:00.0000000,18:00:00.0000000,900,2,Active
+18,Forest Trail Snacks,concession_stand,10,10:00:00.0000000,17:00:00.0000000,450,2,Active
+19,Amazon Adventure Photos,photo_booth,11,09:30:00.0000000,17:30:00.0000000,200,1,Active
+20,Wetlands Cafe,concession_stand,12,10:00:00.0000000,17:00:00.0000000,550,2,Active
+21,Butterfly Garden Shop,gift_shop,13,09:30:00.0000000,18:00:00.0000000,600,2,Active
+22,Nocturnal Treats,concession_stand,14,10:00:00.0000000,17:00:00.0000000,400,2,Active
+23,Bird Aviary Refreshments,concession_stand,15,10:00:00.0000000,17:00:00.0000000,500,2,Active
+24,Madagascar Memories,gift_shop,16,09:00:00.0000000,18:00:00.0000000,700,2,Active
+25,Polar Cafe,concession_stand,17,10:00:00.0000000,17:00:00.0000000,550,2,Active
+26,Kids Discovery Zone,gift_shop,NULL,09:00:00.0000000,18:00:00.0000000,1100,3,Active
+27,Petting Zoo Snacks,concession_stand,NULL,10:00:00.0000000,17:00:00.0000000,400,2,Active
+28,Safari Lodge Restaurant,concession_stand,NULL,11:00:00.0000000,16:00:00.0000000,2500,6,Active

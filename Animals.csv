@@ -1,0 +1,429 @@
+﻿1,Simba,African Lion,6/15/2018,Male,1,3/20/2019,Active
+2,Nala,African Lion,4/10/2019,Female,1,1/15/2020,Active
+3,Thunder,African Elephant,8/22/2015,Male,1,5/10/2016,Active
+4,Grace,African Elephant,11/30/2016,Female,1,6/20/2017,Active
+5,Spotty,Giraffe,2/14/2020,Male,1,8/1/2020,Active
+6,Tallulah,Giraffe,7/5/2019,Female,1,8/1/2020,Active
+7,Aurora,Polar Bear,12/1/2017,Female,2,9/15/2018,Active
+8,Frost,Polar Bear,11/20/2016,Male,2,9/15/2018,Active
+9,Waddles,Emperor Penguin,5/10/2021,Male,2,7/1/2021,Active
+10,Pebble,Emperor Penguin,5/12/2021,Female,2,7/1/2021,Active
+11,Splash,Emperor Penguin,6/15/2022,Male,2,8/20/2022,Active
+12,Coco,Capuchin Monkey,3/8/2019,Female,3,2/10/2020,Active
+13,Diego,Capuchin Monkey,9/22/2018,Male,3,2/10/2020,Active
+14,Rio,Scarlet Macaw,1/30/2020,Male,3,6/15/2020,Active
+15,Azure,Scarlet Macaw,2/15/2020,Female,3,6/15/2020,Active
+16,Slowy,Three-toed Sloth,7/20/2017,Male,3,4/1/2019,Active
+17,Kong,Western Gorilla,5/10/2012,Male,4,8/20/2015,Active
+18,Koko,Western Gorilla,8/15/2014,Female,4,9/10/2016,Active
+19,Charlie,Chimpanzee,3/20/2016,Male,4,1/15/2018,Active
+20,Lucy,Chimpanzee,6/12/2017,Female,4,1/15/2018,Active
+21,Bubbles,Bottlenose Dolphin,4/18/2015,Female,5,3/1/2017,Active
+22,Splash,Bottlenose Dolphin,7/22/2016,Male,5,3/1/2017,Active
+23,Nemo,Clownfish,1/10/2023,Male,5,2/14/2023,Active
+24,Dory,Blue Tang,11/5/2022,Female,5,2/14/2023,Active
+25,Shelly,Sea Turtle,6/15/2010,Female,5,9/20/2015,Active
+26,Sandy,Fennec Fox,2/28/2021,Female,6,6/10/2021,Active
+27,Spike,Desert Tortoise,4/12/2008,Male,6,5/15/2018,Active
+28,Cactus,Meerkat,9/5/2020,Male,6,3/20/2021,Active
+29,Dusty,Meerkat,9/5/2020,Female,6,3/20/2021,Active
+30,Joey,Red Kangaroo,12/20/2019,Male,7,1/15/2021,Active
+31,Sheila,Red Kangaroo,1/15/2020,Female,7,1/15/2021,Active
+32,Boomer,Red Kangaroo,8/10/2018,Male,7,5/1/2020,Active
+33,Cuddles,Koala,5/22/2019,Female,7,7/4/2021,Active
+34,Monty,Burmese Python,3/15/2017,Male,8,8/20/2019,Active
+35,Scales,Green Iguana,6/8/2020,Female,8,4/10/2021,Active
+36,Chomper,American Alligator,9/12/2015,Male,8,11/15/2018,Active
+37,Simba,African Lion,6/15/2018,Male,1,3/20/2019,Active
+38,Nala,African Lion,4/10/2019,Female,1,1/15/2020,Active
+39,Thunder,African Elephant,8/22/2015,Male,1,5/10/2016,Active
+40,Grace,African Elephant,11/30/2016,Female,1,6/20/2017,Active
+41,Spotty,Giraffe,2/14/2020,Male,1,8/1/2020,Active
+42,Tallulah,Giraffe,7/5/2019,Female,1,8/1/2020,Active
+43,Aurora,Polar Bear,12/1/2017,Female,2,9/15/2018,Active
+44,Frost,Polar Bear,11/20/2016,Male,2,9/15/2018,Active
+45,Waddles,Emperor Penguin,5/10/2021,Male,2,7/1/2021,Active
+46,Pebble,Emperor Penguin,5/12/2021,Female,2,7/1/2021,Active
+47,Splash,Emperor Penguin,6/15/2022,Male,2,8/20/2022,Active
+48,Coco,Capuchin Monkey,3/8/2019,Female,3,2/10/2020,Active
+49,Diego,Capuchin Monkey,9/22/2018,Male,3,2/10/2020,Active
+50,Rio,Scarlet Macaw,1/30/2020,Male,3,6/15/2020,Active
+51,Azure,Scarlet Macaw,2/15/2020,Female,3,6/15/2020,Active
+52,Slowy,Three-toed Sloth,7/20/2017,Male,3,4/1/2019,Active
+53,Kong,Western Gorilla,5/10/2012,Male,4,8/20/2015,Active
+54,Koko,Western Gorilla,8/15/2014,Female,4,9/10/2016,Active
+55,Charlie,Chimpanzee,3/20/2016,Male,4,1/15/2018,Active
+56,Lucy,Chimpanzee,6/12/2017,Female,4,1/15/2018,Active
+57,Bubbles,Bottlenose Dolphin,4/18/2015,Female,5,3/1/2017,Active
+58,Splash,Bottlenose Dolphin,7/22/2016,Male,5,3/1/2017,Active
+59,Nemo,Clownfish,1/10/2023,Male,5,2/14/2023,Active
+60,Dory,Blue Tang,11/5/2022,Female,5,2/14/2023,Active
+61,Shelly,Sea Turtle,6/15/2010,Female,5,9/20/2015,Active
+62,Sandy,Fennec Fox,2/28/2021,Female,6,6/10/2021,Active
+63,Spike,Desert Tortoise,4/12/2008,Male,6,5/15/2018,Active
+64,Cactus,Meerkat,9/5/2020,Male,6,3/20/2021,Active
+65,Dusty,Meerkat,9/5/2020,Female,6,3/20/2021,Active
+66,Joey,Red Kangaroo,12/20/2019,Male,7,1/15/2021,Active
+67,Sheila,Red Kangaroo,1/15/2020,Female,7,1/15/2021,Active
+68,Boomer,Red Kangaroo,8/10/2018,Male,7,5/1/2020,Active
+69,Cuddles,Koala,5/22/2019,Female,7,7/4/2021,Active
+70,Monty,Burmese Python,3/15/2017,Male,8,8/20/2019,Active
+71,Scales,Green Iguana,6/8/2020,Female,8,4/10/2021,Active
+72,Chomper,American Alligator,9/12/2015,Male,8,11/15/2018,Active
+73,Zara,Zebra,6/12/2019,Female,1,4/15/2020,Active
+74,Stripes,Zebra,8/20/2018,Male,1,4/15/2020,Active
+75,Dash,Cheetah,3/15/2020,Male,1,5/20/2021,Active
+76,Sprint,Cheetah,5/22/2020,Female,1,5/20/2021,Active
+77,Tank,White Rhinoceros,10/8/2014,Male,1,3/12/2016,Active
+78,Rosie,White Rhinoceros,12/18/2015,Female,1,8/20/2017,Active
+79,Pumba,Warthog,4/5/2021,Male,1,1/15/2022,Active
+80,Willow,Wildebeest,9/22/2019,Female,1,11/10/2020,Active
+81,Hunter,African Wild Dog,11/14/2020,Male,1,12/5/2021,Active
+82,Iceberg,Polar Bear,1/10/2018,Male,2,2/15/2019,Active
+83,Snowball,Arctic Fox,3/8/2021,Female,2,9/12/2021,Active
+84,Blizzard,Arctic Fox,12/22/2020,Male,2,9/12/2021,Active
+85,Flipper,Emperor Penguin,4/18/2022,Female,2,10/1/2022,Active
+86,Tux,Emperor Penguin,6/20/2021,Male,2,1/15/2022,Active
+87,Marble,Harp Seal,2/28/2020,Female,2,4/10/2021,Active
+88,Whiskers,Walrus,8/14/2016,Male,2,11/20/2018,Active
+89,Mango,Spider Monkey,7/15/2019,Female,3,8/20/2020,Active
+90,Banana,Spider Monkey,11/22/2018,Male,3,8/20/2020,Active
+91,Jade,Green Tree Python,5/10/2020,Female,3,6/15/2021,Active
+92,Emerald,Emerald Tree Boa,9/8/2019,Male,3,2/20/2021,Active
+93,Flutter,Blue Morpho Butterfly,2/14/2024,Female,3,3/1/2024,Active
+94,Jewel,Toucan,4/18/2020,Male,3,5/22/2021,Active
+95,Rainbow,Scarlet Macaw,12/10/2019,Female,3,11/15/2020,Active
+96,Pepper,Poison Dart Frog,3/22/2023,Male,3,8/10/2023,Active
+97,Lazy,Two-toed Sloth,6/14/2018,Female,3,1/18/2020,Active
+98,Buzz,Howler Monkey,10/5/2020,Male,3,11/20/2021,Active
+99,Winston,Western Gorilla,7/20/2013,Male,4,5/15/2016,Active
+100,Gentle,Western Gorilla,9/12/2015,Female,4,3/10/2018,Active
+101,Max,Chimpanzee,4/8/2017,Male,4,6/20/2019,Active
+102,Daisy,Chimpanzee,11/18/2018,Female,4,8/12/2020,Active
+103,Bongo,Bonobo,2/22/2016,Male,4,1/15/2019,Active
+104,Luna,Bonobo,5/14/2017,Female,4,1/15/2019,Active
+105,Wave,Bottlenose Dolphin,8/10/2017,Female,5,5/20/2019,Active
+106,Tide,Bottlenose Dolphin,11/22/2016,Male,5,5/20/2019,Active
+107,Pearl,Sea Otter,4/15/2019,Female,5,7/10/2020,Active
+108,Rusty,Sea Otter,9/20/2018,Male,5,7/10/2020,Active
+109,Crush,Green Sea Turtle,6/8/2012,Male,5,9/15/2016,Active
+110,Squirt,Green Sea Turtle,7/22/2020,Male,5,10/5/2021,Active
+111,Marina,Manta Ray,3/14/2015,Female,5,11/20/2018,Active
+112,Glide,Stingray,8/10/2019,Male,5,4/15/2021,Active
+113,Sparkle,Clownfish,2/18/2023,Female,5,5/20/2023,Active
+114,Stripe,Clownfish,3/10/2023,Male,5,5/20/2023,Active
+115,Azure,Blue Tang,12/15/2022,Male,5,6/10/2023,Active
+116,Coral,Seahorse,4/8/2023,Female,5,8/15/2023,Active
+117,Neptune,Seahorse,4/8/2023,Male,5,8/15/2023,Active
+118,Jaws,Reef Shark,10/22/2018,Male,5,5/15/2020,Active
+119,Grace,Hammerhead Shark,7/14/2017,Female,5,5/15/2020,Active
+120,Inky,Giant Pacific Octopus,9/10/2021,Male,5,12/20/2022,Active
+121,Squishy,Jellyfish,5/18/2023,Female,5,9/10/2023,Active
+122,Blink,Jellyfish,6/20/2023,Male,5,9/10/2023,Active
+123,Bubbles,Pufferfish,8/14/2022,Female,5,3/20/2023,Active
+124,Spike,Lionfish,11/22/2021,Male,5,8/15/2022,Active
+125,Dune,Fennec Fox,12/18/2020,Male,6,8/20/2021,Active
+126,Sahara,Desert Hedgehog,5/22/2021,Female,6,1/15/2022,Active
+127,Roadrunner,Greater Roadrunner,8/10/2020,Male,6,9/12/2021,Active
+128,Rocky,Desert Bighorn Sheep,10/15/2018,Male,6,3/18/2020,Active
+129,Pebbles,Desert Tortoise,6/20/2010,Female,6,8/10/2019,Active
+130,Digger,Meerkat,3/14/2021,Male,6,11/20/2021,Active
+131,Scout,Meerkat,3/14/2021,Female,6,11/20/2021,Active
+132,Sunny,Bearded Dragon,7/18/2020,Male,6,10/5/2021,Active
+133,Rattle,Sidewinder,9/22/2019,Female,6,5/15/2021,Active
+134,Talon,Desert Eagle,4/10/2017,Male,6,6/20/2020,Active
+135,Matilda,Red Kangaroo,11/8/2019,Female,7,6/15/2021,Active
+136,Bruce,Red Kangaroo,9/14/2018,Male,7,11/20/2020,Active
+137,Eucalyptus,Koala,3/22/2020,Male,7,9/10/2021,Active
+138,Gumnut,Koala,8/18/2019,Female,7,9/10/2021,Active
+139,Thorny,Thorny Devil,4/14/2021,Male,7,2/18/2022,Active
+140,Spike,Echidna,7/20/2019,Female,7,5/15/2021,Active
+141,Digby,Wombat,10/12/2020,Male,7,1/20/2022,Active
+142,Stella,Sugar Glider,2/8/2022,Female,7,9/15/2022,Active
+143,Glide,Sugar Glider,2/8/2022,Male,7,9/15/2022,Active
+144,Kiwi,Tasmanian Devil,12/10/2019,Female,7,8/20/2021,Active
+145,Slinky,Boa Constrictor,5/14/2018,Female,8,8/20/2020,Active
+146,Coil,Reticulated Python,9/22/2017,Male,8,11/15/2019,Active
+147,Venom,King Cobra,4/18/2019,Male,8,6/20/2021,Active
+148,Fang,Gaboon Viper,8/10/2020,Female,8,3/15/2022,Active
+149,Rex,Komodo Dragon,7/14/2016,Male,8,9/20/2019,Active
+150,Godzilla,Komodo Dragon,10/22/2017,Female,8,9/20/2019,Active
+151,Basil,Basilisk Lizard,3/8/2021,Male,8,1/15/2022,Active
+152,Verde,Green Iguana,11/18/2019,Female,8,8/10/2021,Active
+153,Tiny,Dwarf Crocodile,6/20/2018,Male,8,10/15/2020,Active
+154,Snappy,Snapping Turtle,9/14/2015,Female,8,5/20/2019,Active
+155,Shell,Box Turtle,4/22/2019,Male,8,9/10/2021,Active
+156,Slider,Red-eared Slider,7/10/2020,Female,8,2/18/2022,Active
+157,Gecko,Leopard Gecko,5/14/2021,Male,8,8/20/2022,Active
+158,Chameleon,Veiled Chameleon,9/18/2020,Female,8,4/15/2022,Active
+159,Dart,Blue Poison Dart Frog,11/8/2022,Male,8,6/10/2023,Active
+160,Tai,Giant Panda,8/15/2016,Male,9,5/20/2019,Active
+161,Mei,Giant Panda,9/22/2017,Female,9,5/20/2019,Active
+162,Bamboo,Red Panda,6/10/2019,Male,9,3/15/2021,Active
+163,Cinnamon,Red Panda,4/18/2020,Female,9,3/15/2021,Active
+164,Stripes,Bengal Tiger,12/8/2017,Male,9,8/20/2020,Active
+165,Tigress,Bengal Tiger,10/14/2018,Female,9,8/20/2020,Active
+166,Spots,Snow Leopard,3/22/2018,Female,9,11/15/2020,Active
+167,Ghost,Snow Leopard,11/18/2017,Male,9,11/15/2020,Active
+168,Everest,Himalayan Tahr,7/10/2019,Male,9,9/20/2021,Active
+169,Summit,Yak,5/14/2017,Male,9,6/15/2020,Active
+170,Peak,Bharal,9/18/2020,Female,9,4/10/2022,Active
+171,Crane,Red-crowned Crane,4/22/2019,Male,9,8/15/2021,Active
+172,Elegant,Red-crowned Crane,5/10/2019,Female,9,8/15/2021,Active
+173,Lotus,Asian Small-clawed Otter,11/14/2020,Female,9,6/20/2022,Active
+174,River,Asian Small-clawed Otter,11/14/2020,Male,9,6/20/2022,Active
+175,Golden,Golden Pheasant,3/8/2021,Male,9,1/15/2022,Active
+176,Takin,Takin,8/20/2018,Female,9,5/10/2021,Active
+177,Goral,Himalayan Goral,12/15/2019,Male,9,3/20/2022,Active
+178,Bruno,Grizzly Bear,6/10/2015,Male,10,9/15/2018,Active
+179,Honey,Grizzly Bear,8/22/2016,Female,10,9/15/2018,Active
+180,Shadow,Gray Wolf,4/14/2018,Male,10,11/20/2020,Active
+181,Luna,Gray Wolf,5/18/2018,Female,10,11/20/2020,Active
+182,Alpha,Gray Wolf,10/22/2017,Male,10,11/20/2020,Active
+183,Spirit,White-tailed Deer,5/15/2020,Female,10,9/10/2021,Active
+184,Buck,White-tailed Deer,9/20/2019,Male,10,9/10/2021,Active
+185,Antler,Elk,11/14/2017,Male,10,6/15/2020,Active
+186,Grace,Elk,8/18/2018,Female,10,6/15/2020,Active
+187,Moose,Moose,10/22/2016,Male,10,8/20/2019,Active
+188,Maple,Moose,7/10/2017,Female,10,8/20/2019,Active
+189,Rusty,Red Fox,3/14/2020,Male,10,8/15/2021,Active
+190,Vixen,Red Fox,4/18/2020,Female,10,8/15/2021,Active
+191,Bandit,Raccoon,5/22/2021,Male,10,2/10/2022,Active
+192,Rascal,Raccoon,6/10/2021,Female,10,2/10/2022,Active
+193,Hoots,Great Horned Owl,9/14/2019,Male,10,5/20/2021,Active
+194,Wise,Barred Owl,7/18/2020,Female,10,3/15/2022,Active
+195,Liberty,Bald Eagle,6/22/2017,Female,10,9/20/2020,Active
+196,Stripe,Skunk,8/10/2021,Male,10,6/15/2022,Active
+197,Quill,Porcupine,11/18/2019,Female,10,9/20/2021,Active
+198,Anaconda,Green Anaconda,7/14/2016,Female,11,10/20/2019,Active
+199,River,Green Anaconda,9/22/2017,Male,11,10/20/2019,Active
+200,Piranha,Red-bellied Piranha,4/10/2021,Male,11,8/15/2022,Active
+201,Chomp,Red-bellied Piranha,4/10/2021,Female,11,8/15/2022,Active
+202,Caiman,Black Caiman,8/18/2015,Male,11,11/20/2018,Active
+203,Swamp,Spectacled Caiman,6/22/2018,Female,11,4/15/2021,Active
+204,Ara,Hyacinth Macaw,5/14/2019,Male,11,9/10/2021,Active
+205,Azure,Hyacinth Macaw,6/18/2019,Female,11,9/10/2021,Active
+206,Jabiru,Jabiru Stork,9/10/2018,Male,11,5/20/2021,Active
+207,Capybara,Capybara,11/14/2019,Female,11,3/15/2022,Active
+208,Rodent,Capybara,11/14/2019,Male,11,3/15/2022,Active
+209,Tapir,Brazilian Tapir,10/22/2017,Female,11,8/20/2020,Active
+210,Anteater,Giant Anteater,8/14/2018,Male,11,6/15/2021,Active
+211,Sticky,Giant Anteater,7/18/2019,Female,11,6/15/2021,Active
+212,Jaguar,Jaguar,5/22/2017,Male,11,9/20/2020,Active
+213,Pantera,Jaguar,9/10/2018,Female,11,9/20/2020,Active
+214,Howler,Red Howler Monkey,4/14/2020,Male,11,1/15/2022,Active
+215,Scream,Red Howler Monkey,5/18/2020,Female,11,1/15/2022,Active
+216,Squirrel,Squirrel Monkey,6/10/2021,Female,11,8/20/2022,Active
+217,Uakari,Bald Uakari,10/14/2019,Male,11,11/15/2021,Active
+218,Pink,Amazon River Dolphin,12/18/2016,Female,11,8/20/2019,Active
+219,Boto,Amazon River Dolphin,8/22/2017,Male,11,8/20/2019,Active
+220,Electric,Electric Eel,9/14/2019,Male,11,6/10/2021,Active
+221,Pacu,Pacu,11/18/2020,Female,11,5/15/2022,Active
+222,Arapaima,Arapaima,7/22/2015,Male,11,10/20/2018,Active
+223,Nile,Nile Crocodile,8/10/2014,Male,12,11/15/2018,Active
+224,Cleo,Nile Crocodile,9/14/2015,Female,12,11/15/2018,Active
+225,Hippo,Hippopotamus,6/18/2013,Male,12,9/20/2017,Active
+226,Henrietta,Hippopotamus,7/22/2014,Female,12,9/20/2017,Active
+227,Splash,African Fish Eagle,5/10/2019,Male,12,8/15/2021,Active
+228,Shoebill,Shoebill Stork,9/14/2018,Female,12,6/20/2021,Active
+229,Bill,Shoebill Stork,10/18/2018,Male,12,6/20/2021,Active
+230,Flamingo,Greater Flamingo,4/22/2020,Female,12,1/15/2022,Active
+231,Pink,Lesser Flamingo,5/10/2020,Male,12,1/15/2022,Active
+232,Pelican,Great White Pelican,8/14/2019,Male,12,11/20/2021,Active
+233,Ibis,Sacred Ibis,9/18/2020,Female,12,4/15/2022,Active
+234,Monitor,Nile Monitor,7/22/2018,Male,12,3/10/2021,Active
+235,Otter,African Clawless Otter,11/10/2019,Female,12,6/15/2022,Active
+236,Reed,Sitatunga,10/14/2018,Male,12,8/20/2021,Active
+237,Marsh,Sitatunga,6/18/2019,Female,12,8/20/2021,Active
+238,Monarch,Monarch Butterfly,3/10/2024,Female,13,5/15/2024,Active
+239,Morpho,Blue Morpho Butterfly,2/22/2024,Male,13,5/15/2024,Active
+240,Swallowtail,Eastern Tiger Swallowtail,3/14/2024,Female,13,6/10/2024,Active
+241,Painted,Painted Lady,4/18/2024,Male,13,7/15/2024,Active
+242,Zebra,Zebra Longwing,1/22/2024,Female,13,4/20/2024,Active
+243,Glass,Glasswing Butterfly,2/10/2024,Male,13,5/10/2024,Active
+244,Owl,Owl Butterfly,3/18/2024,Female,13,6/15/2024,Active
+245,Birdwing,Cairns Birdwing,1/14/2024,Male,13,4/10/2024,Active
+246,Atlas,Atlas Moth,2/18/2024,Female,13,5/20/2024,Active
+247,Luna,Luna Moth,3/22/2024,Male,13,6/20/2024,Active
+248,Aye,Aye-aye,10/14/2019,Male,14,8/20/2021,Active
+249,Night,Aye-aye,6/18/2020,Female,14,8/20/2021,Active
+250,Bat,Fruit Bat,4/22/2021,Male,14,9/15/2022,Active
+251,Wings,Flying Fox,9/10/2020,Female,14,9/15/2022,Active
+252,Sonar,Egyptian Fruit Bat,7/14/2021,Male,14,1/20/2023,Active
+253,Loris,Slow Loris,11/18/2019,Female,14,10/15/2021,Active
+254,Tarsier,Philippine Tarsier,8/22/2020,Male,14,5/20/2022,Active
+255,Eyes,Philippine Tarsier,9/10/2020,Female,14,5/20/2022,Active
+256,Kiwi,Brown Kiwi,10/14/2018,Male,14,6/15/2021,Active
+257,Moonlight,Barn Owl,7/18/2019,Female,14,3/10/2022,Active
+258,Hoot,Barn Owl,8/22/2019,Male,14,3/10/2022,Active
+259,Pangolin,Tree Pangolin,9/14/2018,Female,14,11/20/2021,Active
+260,Chirp,Canary,5/10/2022,Male,15,1/15/2023,Active
+261,Tweet,Canary,6/14/2022,Female,15,1/15/2023,Active
+262,Coco,Cockatoo,8/18/2019,Male,15,10/20/2021,Active
+263,Snowflake,Cockatoo,4/22/2020,Female,15,10/20/2021,Active
+264,Parrot,African Grey Parrot,9/10/2018,Male,15,6/15/2021,Active
+265,Echo,African Grey Parrot,7/14/2019,Female,15,6/15/2021,Active
+266,Rainbow,Rainbow Lorikeet,3/18/2021,Male,15,8/20/2022,Active
+267,Spectrum,Rainbow Lorikeet,4/22/2021,Female,15,8/20/2022,Active
+268,Peacock,Indian Peafowl,10/10/2018,Male,15,5/15/2021,Active
+269,Peahen,Indian Peafowl,6/14/2019,Female,15,5/15/2021,Active
+270,Crane,Sandhill Crane,9/18/2017,Male,15,11/20/2020,Active
+271,Egret,Great Egret,11/22/2019,Female,15,4/15/2022,Active
+272,Heron,Blue Heron,8/10/2018,Male,15,9/20/2021,Active
+273,Kingfisher,Belted Kingfisher,7/14/2020,Female,15,6/10/2022,Active
+274,Hummingbird,Ruby-throated Hummingbird,4/18/2022,Male,15,1/15/2023,Active
+275,Buzzy,Rufous Hummingbird,5/22/2022,Female,15,1/15/2023,Active
+276,Cardinal,Northern Cardinal,6/10/2021,Male,15,9/15/2022,Active
+277,Jay,Blue Jay,8/14/2021,Female,15,2/20/2023,Active
+278,Finch,Zebra Finch,9/18/2022,Male,15,5/15/2023,Active
+279,Sparrow,House Sparrow,10/22/2022,Female,15,6/20/2023,Active
+280,King,Ring-tailed Lemur,6/10/2019,Male,16,9/15/2021,Active
+281,Stripes,Ring-tailed Lemur,7/14/2019,Female,16,9/15/2021,Active
+282,Ghost,Sifaka,10/18/2018,Male,16,6/20/2021,Active
+283,Dancer,Sifaka,5/22/2019,Female,16,6/20/2021,Active
+284,Bamboo,Bamboo Lemur,8/10/2020,Male,16,4/15/2022,Active
+285,Leaf,Bamboo Lemur,9/14/2020,Female,16,4/15/2022,Active
+286,Mouse,Mouse Lemur,4/18/2021,Male,16,10/20/2022,Active
+287,Tiny,Mouse Lemur,5/22/2021,Female,16,10/20/2022,Active
+288,Fossa,Fossa,7/10/2018,Male,16,5/15/2021,Active
+289,Cryptic,Fossa,9/14/2019,Female,16,5/15/2021,Active
+290,Gecko,Giant Day Gecko,11/18/2020,Male,16,8/20/2022,Active
+291,Green,Leaf-tailed Gecko,3/22/2021,Female,16,1/15/2023,Active
+292,Chameleon,Panther Chameleon,6/10/2020,Male,16,5/20/2022,Active
+293,Rainbow,Panther Chameleon,7/14/2020,Female,16,5/20/2022,Active
+294,Tenrec,Streaked Tenrec,8/18/2021,Male,16,3/10/2023,Active
+295,Arctic,Polar Bear,11/10/2017,Female,17,8/15/2019,Active
+296,Tundra,Polar Bear,10/14/2016,Male,17,8/15/2019,Active
+297,Snowy,Snowy Owl,6/18/2020,Female,17,4/20/2022,Active
+298,White,Snowy Owl,7/22/2020,Male,17,4/20/2022,Active
+299,Musk,Musk Ox,9/10/2017,Male,17,11/15/2020,Active
+300,Wool,Musk Ox,8/14/2018,Female,17,11/15/2020,Active
+301,Caribou,Caribou,10/18/2018,Male,17,6/20/2021,Active
+302,Reindeer,Caribou,7/22/2019,Female,17,6/20/2021,Active
+303,Thunder,American Bison,7/10/2015,Male,18,10/15/2018,Active
+304,Prairie,American Bison,8/14/2016,Female,18,10/15/2018,Active
+305,Shadow,Black Bear,9/18/2017,Male,18,5/20/2020,Active
+306,Berry,Black Bear,6/22/2018,Female,18,5/20/2020,Active
+307,Timber,Timber Wolf,4/10/2019,Male,18,8/15/2021,Active
+308,Moon,Timber Wolf,5/14/2019,Female,18,8/15/2021,Active
+309,Storm,Timber Wolf,11/18/2018,Male,18,8/15/2021,Active
+310,River,North American Beaver,7/22/2020,Male,18,3/10/2022,Active
+311,Dam,North American Beaver,8/10/2020,Female,18,3/10/2022,Active
+312,Copper,American Red Squirrel,5/14/2022,Male,18,1/15/2023,Active
+313,Acorn,American Red Squirrel,6/18/2022,Female,18,1/15/2023,Active
+314,Hoot,Great Gray Owl,10/22/2019,Male,18,11/20/2021,Active
+315,Silent,Great Gray Owl,3/10/2020,Female,18,11/20/2021,Active
+316,Soar,Golden Eagle,8/14/2017,Male,18,6/15/2020,Active
+317,Talon,Red-tailed Hawk,9/18/2019,Female,18,4/20/2022,Active
+318,Fisher,American Marten,11/22/2020,Male,18,8/15/2022,Active
+319,Pine,American Marten,4/10/2021,Female,18,8/15/2022,Active
+320,Spike,North American Porcupine,8/14/2020,Male,18,5/20/2022,Active
+321,Emerald,Emerald Tree Boa,9/10/2018,Female,19,6/15/2021,Active
+322,Coil,Green Anaconda,11/14/2016,Male,19,8/20/2019,Active
+323,Spike,Green Iguana,5/18/2020,Male,19,3/10/2022,Active
+324,Verde,Common Green Iguana,6/22/2020,Female,19,3/10/2022,Active
+325,Poison,Strawberry Poison Dart Frog,4/10/2022,Male,19,1/15/2023,Active
+326,Berry,Strawberry Poison Dart Frog,5/14/2022,Female,19,1/15/2023,Active
+327,Blue,Blue Poison Dart Frog,6/18/2022,Male,19,2/20/2023,Active
+328,Sky,Blue Poison Dart Frog,7/22/2022,Female,19,2/20/2023,Active
+329,Red,Red-eyed Tree Frog,8/10/2021,Male,19,9/15/2022,Active
+330,Eyes,Red-eyed Tree Frog,9/14/2021,Female,19,9/15/2022,Active
+331,Morph,Blue Morpho Butterfly,1/18/2024,Male,19,4/10/2024,Active
+332,Flutter,Postman Butterfly,2/22/2024,Female,19,5/15/2024,Active
+333,Jewel,Spangled Cotinga,10/10/2020,Male,19,6/20/2022,Active
+334,Plume,Cock-of-the-rock,11/14/2019,Male,19,4/15/2022,Active
+335,Orange,Cock-of-the-rock,7/18/2020,Female,19,4/15/2022,Active
+336,Ziggy,Zigzag Heron,8/22/2019,Male,19,10/20/2021,Active
+337,Tree,Green Aracari,9/10/2020,Male,19,8/15/2022,Active
+338,Beak,Channel-billed Toucan,10/14/2019,Female,19,5/20/2022,Active
+339,Ocelot,Ocelot,11/18/2018,Male,19,9/15/2021,Active
+340,Spots,Margay,12/22/2019,Female,19,7/10/2022,Active
+341,Rex,Nile Crocodile,8/10/2013,Male,20,10/15/2017,Active
+342,Delta,Nile Crocodile,9/14/2014,Female,20,10/15/2017,Active
+343,Thunder,Hippopotamus,10/18/2012,Male,20,8/20/2016,Active
+344,River,Hippopotamus,11/22/2013,Female,20,8/20/2016,Active
+345,Pinky,Greater Flamingo,6/10/2019,Female,20,9/15/2021,Active
+346,Rose,Greater Flamingo,7/14/2019,Male,20,9/15/2021,Active
+347,Coral,Lesser Flamingo,8/18/2020,Female,20,4/20/2022,Active
+348,Blush,Lesser Flamingo,9/22/2020,Male,20,4/20/2022,Active
+349,Spoonbill,African Spoonbill,10/10/2019,Female,20,1/15/2022,Active
+350,Scoop,Yellow-billed Stork,4/14/2020,Male,20,6/20/2022,Active
+351,Hammerkop,Hamerkop,11/18/2019,Female,20,3/10/2022,Active
+352,Fish,African Fish Eagle,7/22/2018,Male,20,5/15/2021,Active
+353,Splash,Goliath Heron,8/10/2019,Female,20,8/20/2022,Active
+354,Swamp,Marsh Mongoose,9/14/2020,Male,20,10/15/2022,Active
+355,Reed,African Reed Frog,10/18/2022,Female,20,5/20/2023,Active
+356,Water,African Clawless Otter,5/22/2019,Male,20,2/10/2022,Active
+357,Emperor,Purple Emperor,1/10/2024,Male,21,4/15/2024,Active
+358,Royal,Red Admiral,2/14/2024,Female,21,5/20/2024,Active
+359,Peacock,Peacock Butterfly,3/18/2024,Male,21,6/25/2024,Active
+360,Eye,Common Buckeye,1/22/2024,Female,21,4/10/2024,Active
+361,Sulphur,Cloudless Sulphur,2/10/2024,Male,21,5/15/2024,Active
+362,Yellow,Yellow Swallowtail,3/14/2024,Female,21,6/20/2024,Active
+363,Comma,Question Mark Butterfly,1/18/2024,Male,21,4/25/2024,Active
+364,Pearl,Pearl Crescent,2/22/2024,Female,21,5/30/2024,Active
+365,Viceroy,Viceroy Butterfly,3/10/2024,Male,21,6/15/2024,Active
+366,Fritillary,Gulf Fritillary,1/14/2024,Female,21,4/20/2024,Active
+367,Cecropia,Cecropia Moth,2/18/2024,Male,21,5/25/2024,Active
+368,Polyphemus,Polyphemus Moth,3/22/2024,Female,21,6/30/2024,Active
+369,Io,Io Moth,1/26/2024,Male,21,5/5/2024,Active
+370,Promethea,Promethea Moth,2/14/2024,Female,21,5/20/2024,Active
+371,Rosy,Rosy Maple Moth,3/18/2024,Male,21,6/25/2024,Active
+372,Echo,Egyptian Fruit Bat,7/10/2020,Male,22,4/15/2022,Active
+373,Sonic,Mexican Free-tailed Bat,8/14/2021,Female,22,1/20/2023,Active
+374,Radar,Little Brown Bat,9/18/2021,Male,22,2/25/2023,Active
+375,Night,Greater Horseshoe Bat,10/22/2020,Female,22,8/10/2022,Active
+376,Squeaks,Common Vampire Bat,11/10/2021,Male,22,6/15/2023,Active
+377,Shadow,Slow Loris,7/14/2019,Male,22,11/20/2021,Active
+378,Cuddle,Pygmy Slow Loris,8/18/2020,Female,22,5/15/2022,Active
+379,Biggy,Greater Bushbaby,9/22/2020,Male,22,9/20/2022,Active
+380,Bounce,Lesser Bushbaby,10/10/2021,Female,22,3/10/2023,Active
+381,Spiny,Tenrec,11/14/2020,Male,22,10/15/2022,Active
+382,Hedge,Four-toed Hedgehog,4/18/2021,Female,22,1/20/2023,Active
+383,Sugar,Sugar Glider,5/22/2021,Male,22,2/25/2023,Active
+384,Glide,Sugar Glider,6/10/2021,Female,22,2/25/2023,Active
+385,Opossum,Virginia Opossum,12/14/2020,Male,22,11/20/2022,Active
+386,Crimson,Scarlet Macaw,5/10/2019,Male,23,9/15/2021,Active
+387,Ruby,Scarlet Macaw,6/14/2019,Female,23,9/15/2021,Active
+388,Blue,Blue and Gold Macaw,7/18/2018,Male,23,6/20/2021,Active
+389,Gold,Blue and Gold Macaw,8/22/2018,Female,23,6/20/2021,Active
+390,Keel,Keel-billed Toucan,9/10/2020,Male,23,4/15/2022,Active
+391,Bill,Toco Toucan,10/14/2020,Female,23,4/15/2022,Active
+392,Crown,Victoria Crowned Pigeon,11/18/2019,Male,23,1/20/2022,Active
+393,Majesty,Victoria Crowned Pigeon,4/22/2020,Female,23,1/20/2022,Active
+394,Stork,Wood Stork,8/10/2019,Male,23,10/15/2021,Active
+395,Spoon,Roseate Spoonbill,9/14/2020,Female,23,6/20/2022,Active
+396,Pink,Scarlet Ibis,10/18/2020,Male,23,8/25/2022,Active
+397,Scarlet,Scarlet Ibis,11/22/2020,Female,23,8/25/2022,Active
+398,Paradise,Bird of Paradise,7/10/2019,Male,23,3/15/2022,Active
+399,Plume,Greater Bird of Paradise,8/14/2019,Female,23,3/15/2022,Active
+400,Hornbill,Great Hornbill,9/18/2018,Male,23,11/20/2021,Active
+401,Casque,Rhinoceros Hornbill,10/22/2019,Female,23,5/15/2022,Active
+402,Pheasant,Lady Amhersts Pheasant,11/10/2020,Male,23,1/20/2023,Active
+403,Fancy,Reeves Pheasant,4/14/2021,Female,23,4/25/2023,Active
+404,Jump,Coquerel Sifaka,5/10/2019,Male,24,9/15/2021,Active
+405,Hop,Coquerel Sifaka,6/14/2019,Female,24,9/15/2021,Active
+406,Crown,Crowned Lemur,7/18/2020,Male,24,4/20/2022,Active
+407,Tiara,Crowned Lemur,8/22/2020,Female,24,4/20/2022,Active
+408,Ruffed,Black-and-white Ruffed Lemur,9/10/2019,Male,24,1/15/2022,Active
+409,Collar,Black-and-white Ruffed Lemur,10/14/2019,Female,24,1/15/2022,Active
+410,Red,Red Ruffed Lemur,11/18/2020,Male,24,8/20/2022,Active
+411,Crimson,Red Ruffed Lemur,4/22/2020,Female,24,8/20/2022,Active
+412,Indri,Indri,8/10/2018,Male,24,6/15/2021,Active
+413,Song,Indri,9/14/2018,Female,24,6/15/2021,Active
+414,Vari,Brown Lemur,10/18/2021,Male,24,5/20/2023,Active
+415,Cocoa,Brown Lemur,11/22/2021,Female,24,5/20/2023,Active
+416,Satanic,Satanic Leaf-tailed Gecko,4/10/2021,Male,24,1/15/2023,Active
+417,Mossy,Mossy Leaf-tailed Gecko,5/14/2021,Female,24,2/20/2023,Active
+418,Parson,Parsons Chameleon,6/18/2020,Male,24,9/15/2022,Active
+419,Giant,Giant Madagascar Hissing Cockroach,7/22/2022,Female,24,3/10/2023,Active
+420,Frost,Arctic Fox,8/10/2020,Male,25,5/15/2022,Active
+421,Snow,Arctic Fox,9/14/2020,Female,25,5/15/2022,Active
+422,Ice,Arctic Hare,10/18/2021,Male,25,2/20/2023,Active
+423,Cotton,Arctic Hare,11/22/2021,Female,25,2/20/2023,Active
+424,Lemming,Norway Lemming,4/10/2022,Male,25,8/15/2023,Active
+425,Tundra,Collared Lemming,5/14/2022,Female,25,8/15/2023,Active
+426,Ermine,Ermine,6/18/2021,Male,25,1/20/2023,Active
+427,Stoat,Stoat,7/22/2021,Female,25,1/20/2023,Active
+428,Ptarmigan,Rock Ptarmigan,8/10/2021,Female,25,3/25/2023,Active
+429,Snowy,Snowy Owl,9/14/2020,Male,25,11/20/2022,Active

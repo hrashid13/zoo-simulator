@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End Simulation - Zoo Simulator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Press Start 2P', monospace;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            image-rendering: pixelated;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .panel {
+            background: #2a2a2a;
+            border: 4px solid #000;
+            box-shadow: 0 8px 0 #000, 0 8px 20px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+        }
+        
+        .panel-header {
+            background: linear-gradient(to bottom, #4a4a4a, #2a2a2a);
+            border-bottom: 4px solid #000;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #ffd700;
+            font-size: 16px;
+            text-shadow: 3px 3px 0 #000;
+            text-align: center;
+        }
+        
+        h2 {
+            color: #00ff00;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .panel-content {
+            padding: 30px;
+            color: #fff;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            color: #aaa;
+            font-size: 9px;
+            margin-bottom: 8px;
+        }
+        
+        input, select {
+            width: 100%;
+            background: #1a1a1a;
+            border: 2px solid #444;
+            color: #fff;
+            padding: 12px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 10px;
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: #00ff00;
+        }
+        
+        .btn {
+            background: #00ff00;
+            color: #000;
+            border: 3px solid #000;
+            padding: 15px 30px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 10px;
+            cursor: pointer;
+            box-shadow: 4px 4px 0 #000;
+            transition: all 0.1s;
+            width: 100%;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            background: #00cc00;
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0 #000;
+        }
+        
+        .btn:active {
+            transform: translate(4px, 4px);
+            box-shadow: 0 0 0 #000;
+        }
+        
+        .btn-secondary {
+            background: #666;
+            color: #fff;
+        }
+        
+        .btn-secondary:hover {
+            background: #555;
+        }
+        
+        .btn-danger {
+            background: #ff4444;
+            color: #fff;
+        }
+        
+        .btn-danger:hover {
+            background: #cc0000;
+        }
+        
+        .session-list {
+            list-style: none;
+        }
+        
+        .session-item {
+            background: #1a1a1a;
+            border: 2px solid #444;
+            padding: 15px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8px;
+        }
+        
+        .session-info {
+            flex: 1;
+        }
+        
+        .session-status {
+            display: inline-block;
+            padding: 4px 8px;
+            margin-left: 10px;
+            border-radius: 3px;
+            font-size: 7px;
+        }
+        
+        .status-active {
+            background: #00ff00;
+            color: #000;
+        }
+        
+        .status-completed {
+            background: #666;
+            color: #fff;
+        }
+        
+        .session-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn-small {
+            padding: 8px 12px;
+            font-size: 8px;
+            width: auto;
+            margin: 0;
+        }
+        
+        .loading {
+            text-align: center;
+            color: #aaa;
+            font-size: 10px;
+            padding: 20px;
+        }
+        
+        .error {
+            background: #ff4444;
+            color: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #000;
+            font-size: 8px;
+        }
+        
+        .success {
+            background: #00ff00;
+            color: #000;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #000;
+            font-size: 8px;
+        }
+        
+        #reportModal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            padding: 20px;
+            z-index: 1000;
+            overflow-y: auto;
+        }
+        
+        #reportModal.show {
+            display: block;
+        }
+        
+        .modal-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .close-modal {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1001;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="panel">
+            <div class="panel-header">
+                <h1>🦁 SIMULATION MANAGER 🦁</h1>
+            </div>
+            <div class="panel-content">
+                <div id="messageArea"></div>
+                
+                <h2>📊 Your Simulation Sessions</h2>
+                <div id="sessionsList" class="loading">Loading sessions...</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal for displaying reports -->
+    <div id="reportModal">
+        <button class="btn btn-danger close-modal" onclick="closeReportModal()">✕ CLOSE</button>
+        <div class="modal-content" id="reportContent"></div>
+    </div>
+
+    <script>
+        let sessions = [];
+        
+        // Load all sessions on page load
+        async function loadSessions() {
+            try {
+                const response = await fetch('/api/simulation/sessions');
+                const data = await response.json();
+                sessions = data.sessions;
+                displaySessions();
+            } catch (error) {
+                console.error('Error loading sessions:', error);
+                showError('Failed to load sessions');
+            }
+        }
+        
+        // Display sessions in the list
+        function displaySessions() {
+            const container = document.getElementById('sessionsList');
+            
+            if (sessions.length === 0) {
+                container.innerHTML = '<div class="loading">No simulation sessions found.</div>';
+                return;
+            }
+            
+            const html = sessions.map(session => {
+                const statusClass = session.Status === 'Active' ? 'status-active' : 'status-completed';
+                const endButton = session.Status === 'Active' 
+                    ? `<button class="btn btn-danger btn-small" onclick="endSimulation(${session.SessionID})">🛑 END</button>`
+                    : '';
+                
+                return `
+                    <div class="session-item">
+                        <div class="session-info">
+                            <strong>Session #${session.SessionID}</strong>
+                            <span class="session-status ${statusClass}">${session.Status}</span>
+                            <br>
+                            <small>
+                                Started: ${new Date(session.StartDate).toLocaleDateString()} | 
+                                Days: ${session.TotalDays} | 
+                                Revenue: $${session.TotalRevenue.toLocaleString()}
+                            </small>
+                        </div>
+                        <div class="session-actions">
+                            ${endButton}
+                            <button class="btn btn-secondary btn-small" onclick="viewReport(${session.SessionID})">📄 VIEW REPORT</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            container.innerHTML = `<ul class="session-list">${html}</ul>`;
+        }
+        
+        // End a simulation
+        async function endSimulation(sessionId) {
+            if (!confirm(`Are you sure you want to end simulation session #${sessionId}? This will generate a final report.`)) {
+                return;
+            }
+            
+            try {
+                showMessage('Ending simulation...', 'info');
+                
+                const response = await fetch('/api/simulation/end', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ sessionId })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    showMessage('Simulation ended successfully! Generating report...', 'success');
+                    await loadSessions(); // Reload sessions
+                    viewReport(sessionId); // Show the report
+                } else {
+                    throw new Error(data.message || 'Failed to end simulation');
+                }
+            } catch (error) {
+                console.error('Error ending simulation:', error);
+                showError('Failed to end simulation: ' + error.message);
+            }
+        }
+        
+        // View report for a session
+        async function viewReport(sessionId) {
+            try {
+                showMessage('Generating report...', 'info');
+                
+                const response = await fetch(`/api/simulation/report/${sessionId}/html`);
+                const html = await response.text();
+                
+                document.getElementById('reportContent').innerHTML = html;
+                document.getElementById('reportModal').classList.add('show');
+                clearMessage();
+            } catch (error) {
+                console.error('Error viewing report:', error);
+                showError('Failed to generate report: ' + error.message);
+            }
+        }
+        
+        // Close report modal
+        function closeReportModal() {
+            document.getElementById('reportModal').classList.remove('show');
+        }
+        
+        // Show message
+        function showMessage(message, type) {
+            const messageArea = document.getElementById('messageArea');
+            const className = type === 'success' ? 'success' : type === 'error' ? 'error' : 'loading';
+            messageArea.innerHTML = `<div class="${className}">${message}</div>`;
+        }
+        
+        function showError(message) {
+            showMessage(message, 'error');
+        }
+        
+        function clearMessage() {
+            document.getElementById('messageArea').innerHTML = '';
+        }
+        
+        // Load sessions on page load
+        loadSessions();
+        
+        // Refresh sessions every 30 seconds
+        setInterval(loadSessions, 30000);
+    </script>
+</body>
+</html>
